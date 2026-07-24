@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Inspiration — a taste library for defeating AI slop</title>
+    <meta
+      name="description"
+      content="A curated library of web-design inspiration, grouped by style, with the vocabulary, build briefs and image prompts to reproduce each look."
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23c2623a'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' fill='%23fdfbf6' text-anchor='middle'%3EI%3C/text%3E%3C/svg%3E"
+    />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">INSPIRAT<b>I</b>ON</span>
+        <span class="brand-sub">Taste Library</span>
+      </div>
+      <div class="topbar-meta"><b id="lib-total">0</b> references curated</div>
+    </header>
+
+    <section class="hero">
+      <p class="hero-kicker">Step 1 — Cultivate taste</p>
+      <h1>Curate what good looks like. <em>Defeat AI slop.</em></h1>
+      <p class="hero-lede">
+        AI has no taste — you do. This is a library of design you actually like,
+        grouped by style and decoded into the vocabulary that makes each one
+        work. Steal the language, copy the brief, paste it into your build. Start
+        from taste instead of the regression to the mean.
+      </p>
+      <div class="hero-steps">
+        <span><b>01</b> Curate a library</span>
+        <span><b>02</b> Name the vocabulary</span>
+        <span><b>03</b> Brief &amp; build</span>
+      </div>
+    </section>
+
+    <div class="filterbar">
+      <nav class="filters" id="filters" aria-label="Filter by design style"></nav>
+    </div>
+
+    <main>
+      <div class="grid" id="grid"></div>
+    </main>
+
+    <footer class="site-foot">
+      <span>Inspiration — your taste, in one place.</span>
+      <span
+        >Add your own in
+        <a href="js/data.js">js/data.js</a> · click any card for its brief.</span
+      >
+    </footer>
+
+    <!-- Detail modal -->
+    <div
+      class="modal"
+      id="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-hidden="true"
+    >
+      <div class="modal-card"></div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/posters.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

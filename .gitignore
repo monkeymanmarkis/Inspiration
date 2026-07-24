@@ -1,0 +1,12 @@
+# dependencies (this project has none, but just in case)
+node_modules/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# local server logs
+*.log
